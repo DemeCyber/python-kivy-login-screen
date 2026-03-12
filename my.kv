@@ -1,0 +1,95 @@
+WindowManager:
+    LoginWindow:
+    CreateAccountWindow:
+    MainWindow:
+
+<LoginWindow>:
+    email: email
+    password: password
+
+    GridLayout:
+        cols: 1
+        padding: 40
+        spacing: 20
+
+        Label:
+            text: "Login"
+            font_size: 32
+
+        TextInput:
+            id: email
+            hint_text: "Email"
+            multiline: False
+
+        TextInput:
+            id: password
+            hint_text: "Password"
+            password: True
+            multiline: False
+
+        Button:
+            text: "Login"
+            on_release:
+                root.loginBtn()
+
+        Button:
+            text: "Create Account"
+            on_release:
+                root.createBtn()
+
+
+<CreateAccountWindow>:
+    namee: namee
+    email: email
+    password: password
+
+    GridLayout:
+        cols: 1
+        padding: 40
+        spacing: 20
+
+        Label:
+            text: "Create Account"
+            font_size: 32
+
+        TextInput:
+            id: namee
+            hint_text: "Name"
+            multiline: False
+
+        TextInput:
+            id: email
+            hint_text: "Email"
+            multiline: False
+
+        TextInput:
+            id: password
+            hint_text: "Password"
+            password: True
+            multiline: False
+
+        Button:
+            text: "Submit"
+            on_release:
+                root.submit()
+
+        Button:
+            text: "Back"
+            on_release:
+                root.login()
+
+
+<MainWindow>:
+
+    GridLayout:
+        cols: 1
+        padding: 40
+        spacing: 20
+
+        Label:
+            text: "You are logged in"
+
+        Button:
+            text: "Log Out"
+            on_release:
+                root.logOut()
